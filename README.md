@@ -1,4 +1,5 @@
-# PCB Defect Detection Using YOLO
+# PCB Defect Detection Using YOLOv12-s
+
 
 ## Project Overview
 This project focuses on automated defect detection in
