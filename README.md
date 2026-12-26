@@ -58,6 +58,20 @@ These are recorded preliminary validation results.
 The model configuration and class mapping require
 further verification.
 
+## Result Visualization
+
+### Class-wise mAP@50
+![Class-wise mAP50](Results/classwise_map50.png)
+
+### Defect Distribution
+![Defect Distribution](Results/validation_defect_distribution.png)
+
+### Training Performance
+![Training Performance](Results/training_performance.png)
+
+### Training Loss
+![Training Loss](Results/training_loss.png)
+
 ## Applications
 - PCB quality inspection
 - Electronics manufacturing
