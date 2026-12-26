@@ -1,0 +1,10 @@
+ultralytics==8.3.246
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+PyYAML
+graphviz
